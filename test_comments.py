@@ -3,7 +3,7 @@ import json
 from dotenv import load_dotenv
 from youtube_tools import YouTubeTools
 
-# 1. تحميل الإعدادات والمفتاح
+
 load_dotenv()
 API_KEY = os.getenv("YOUTUBE_API_KEY")
 
@@ -11,10 +11,9 @@ if not API_KEY:
     print("❌ Error: Please set YOUTUBE_API_KEY in your .env file.")
     exit()
 
-# 2. تجهيز الأداة
+
 yt_tools = YouTubeTools(api_key=API_KEY)
 
-# 3. بيانات الفيديو (المدخلات الثابتة للتجربة)
 target_video = {
     "video_id": "-LQ54LDZg8Q",
     "title": "ملف اليمن يشعل حربا إعلامية بين السعودية والإمارات"
